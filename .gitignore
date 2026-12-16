@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/build.sh
+!/Sources/
+!/Sources/SkydiveVoice.swift
+!/Sources/Info.plist
+!/assets/
+!/assets/chime.wav
+!/assets/cover.png
+!/assets/voice-path.svg

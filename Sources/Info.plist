@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>local.jarvis.SkydiveVoiceLauncher</string>
+    <key>CFBundleExecutable</key><string>SkydiveVoice</string>
+    <key>CFBundleName</key><string>Jarvis for Skydive</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.1</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSAccessibilityUsageDescription</key>
+    <string>应你的请求读取 Skydive 会话菜单，并在需要时选择“开始语音”。</string>
+</dict>
+</plist>
