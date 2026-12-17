@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> &nbsp; | &nbsp; <a href="README.en.md">English</a></p>
+
 ![Jarvis? 把你的 Skydive 变成贾维斯。右侧仪表由随附提示音的波形绘制。](assets/cover.png)
 
 # 喊一声 Jarvis，让 Mac 听你说话

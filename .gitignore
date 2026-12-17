@@ -1,7 +1,9 @@
 *
 !/.gitignore
 !/README.md
+!/README.en.md
 !/SECURITY.md
+!/SECURITY.en.md
 !/build.sh
 !/Sources/
 !/Sources/SkydiveVoice.swift
@@ -9,4 +11,5 @@
 !/assets/
 !/assets/chime.wav
 !/assets/cover.png
+!/assets/cover-en.png
 !/assets/voice-path.svg

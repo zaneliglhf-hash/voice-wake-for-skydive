@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> &nbsp; | &nbsp; <a href="SECURITY.en.md">English</a></p>
+
 # 先看清权限，再开麦
 
 | 谁在运行 | 能做什么 |
